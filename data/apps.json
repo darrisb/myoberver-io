@@ -3,15 +3,15 @@
     {
       "name": "Voice AI",
       "description": "AI phone agents for inbound and outbound calls",
-      "url": "https://scripts.myobserver.io",
-      "status": "Launching soon",
-      "live": false,
+      "url": "https://voice.myobserver.io",
+      "status": "Available",
+      "live": true,
       "icon": "phone"
     },
     {
       "name": "Geo-Locator",
       "description": "Interactive maps of every location you manage",
-      "url": "https://app.geo.myobserver.io",
+      "url": "#",
       "status": "Launching soon",
       "live": false,
       "icon": "pin"

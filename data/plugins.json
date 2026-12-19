@@ -4,21 +4,28 @@
       "name": "Runtime Error Monitor",
       "description": "Groups recurring PHP and WordPress errors and shows them on a daily heatmap.",
       "url": "https://wordpress.org/plugins/myobserver-runtime-error-monitor/",
-      "status": "v3.0.3",
+      "status": "v4.0.1",
       "live": true
     },
     {
       "name": "AI Shopping Assistant for WooCommerce",
       "description": "A storefront chat that answers shoppers from your own products and documents.",
       "url": "https://wordpress.org/plugins/my-observer-rag-chat-assistant-for-woocommerce/",
-      "status": "v2.1.0",
+      "status": "v2.1.1",
       "live": true
     },
     {
       "name": "Network Monitor",
       "description": "Watches your site's network activity. Pairs with the Error Monitor.",
+      "url": "https://wordpress.org/plugins/myobserver-runtime-network-monitor/",
+      "status": "v1.0.3",
+      "live": true
+    },
+    {
+      "name": "AI Receptionist",
+      "description": "AI Receptionist Connector links your site to an AI phone receptionist and keeps it trained on your content.",
       "url": "",
-      "status": "Coming soon",
+      "status": "Launching soon",
       "live": false
     }
   ]
